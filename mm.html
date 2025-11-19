@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>KALAL — Crypto Swap Service</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+    /* GLOBAL */
+    body {
+        margin: 0;
+        background: #0d0d0d;
+        color: #ffffff;
+        font-family: Arial, sans-serif;
+        overflow-x: hidden;
+    }
+
+    /* PARALLAX BANNER */
+    .banner {
+        width: 100%;
+        height: 360px;
+        background: url('https://cdn.discordapp.com/attachments/1440540209564614716/1440571297779290237/Kalal_Cryptocurrency_Swap_Logo.png?ex=691ea411&is=691d5291&hm=e9b46979ab6d0e40af17ac081a90b1529098c5bcf1f06f514ea11787c7b1375a&')
+                    center/cover no-repeat;
+        background-attachment: fixed;
+        animation: fadeIn 1.8s ease-in-out;
+    }
+
+    /* MAIN CONTAINER */
+    .content-box {
+        width: 90%;
+        max-width: 900px;
+        margin: -120px auto 0;
+        text-align: center;
+    }
+
+    /* FLOATING LOGO */
+    .logo {
+        width: 160px;
+        height: 160px;
+        border-radius: 50%;
+        border: 4px solid #0d0d0d;
+        animation: float 4s ease-in-out infinite;
+    }
+
+    @keyframes float {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-12px); }
+    }
+
+    /* TITLE */
+    h1 {
+        margin-top: 20px;
+        font-size: 38px;
+        letter-spacing: 1px;
+        font-weight: 700;
+        color: #2ecc71;
+        animation: fadeInUp 1.6s;
+    }
+
+    /* TAGLINE */
+    .tagline {
+        margin-top: 6px;
+        font-size: 17px;
+        color: #dcdcdc;
+        opacity: 0.9;
+        animation: fadeInUp 1.7s;
+    }
+
+    @keyframes fadeInUp {
+        from { opacity: 0; transform: translateY(15px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* BUTTON */
+    .discord-btn {
+        display: inline-block;
+        margin-top: 22px;
+        padding: 12px 32px;
+        background: #5865F2;
+        border-radius: 8px;
+        color: white;
+        font-size: 18px;
+        text-decoration: none;
+        transition: 0.25s;
+        animation: fadeIn 1.8s;
+    }
+
+    .discord-btn:hover {
+        transform: scale(1.07);
+        background: #4752c4;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; }
+        to { opacity: 1; }
+    }
+
+    /* SECTION TITLE */
+    .section-title {
+        margin-top: 60px;
+        font-size: 28px;
+        font-weight: 600;
+        color: #2ecc71;
+        animation: fadeIn 2s;
+    }
+
+    /* TOS BOXES */
+    .tos-box {
+        background: #141414;
+        border: 1px solid #222;
+        padding: 20px;
+        border-radius: 12px;
+        margin-top: 18px;
+        text-align: left;
+        animation: fadeIn 2s;
+    }
+
+    .tos-box h3 {
+        margin: 0 0 8px 0;
+        font-size: 20px;
+        color: #42ff91;
+    }
+
+    .tos-box p {
+        margin: 0;
+        color: #cccccc;
+        line-height: 1.6;
+        font-size: 15px;
+    }
+
+    /* FOOTER */
+    .footer {
+        margin-top: 40px;
+        padding-bottom: 30px;
+        font-size: 14px;
+        color: #666;
+        animation: fadeIn 2s;
+    }
+
+</style>
+</head>
+
+<body>
+
+<div class="banner"></div>
+
+<div class="content-box">
+
+    <img class="logo" 
+        src="https://cdn.discordapp.com/avatars/1439569229987971213/86d70d133ce628933a1f2cbc190a7d55.webp?size=2048">
+
+    <h1>KALAL</h1>
+
+    <p class="tagline">The most seamless and secure way to swap cryptocurrency.</p>
+
+    <a href="https://discord.gg/zKzR9YyGQa" class="discord-btn">Join Our Discord</a>
+
+    <div class="section-title">Terms of Service</div>
+
+    <div class="tos-box">
+        <h3>1. Service Usage</h3>
+        <p>By using KALAL, you agree to follow all rules and instructions provided by our system and staff.</p>
+    </div>
+
+    <div class="tos-box">
+        <h3>2. Swap Responsibility</h3>
+        <p>You must send correct amounts and wallet addresses. Wrong address results in irreversible loss.</p>
+    </div>
+
+    <div class="tos-box">
+        <h3>3. No Refund Policy</h3>
+        <p>All swaps are final. No refund is possible after crypto is sent.</p>
+    </div>
+
+    <div class="tos-box">
+        <h3>4. Anti-Scam Warning</h3>
+        <p>Our staff never DMs first. Only talk inside official Discord tickets to stay safe.</p>
+    </div>
+
+    <div class="tos-box">
+        <h3>5. Network Delays</h3>
+        <p>Blockchain confirmations may take longer due to network congestion. Delays are normal.</p>
+    </div>
+
+    <div class="tos-box">
+        <h3>6. Agreement</h3>
+        <p>Using our system means you automatically accept these Terms of Service.</p>
+    </div>
+
+    <div class="footer">© 2025 KALAL Swap Service</div>
+
+</div>
+
+</body>
+</html>
